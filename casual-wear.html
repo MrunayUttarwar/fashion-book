@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casual Wear - StyleBook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">👕 StyleBook</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="casual-wear.html" class="active">Casual Wear</a></li>
+      <li><a href="formal-attire.html">Formal Attire</a></li>
+      <li><a href="accessories.html">Accessories</a></li>
+      <li><a href="footwear.html">Footwear</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Casual Wear Section -->
+  <section class="gallery-page">
+    <h2 class="fashion-accent">👕 Casual Wear</h2>
+    <div class="gallery-container" id="galleryContainer">
+      <!-- Items inserted dynamically -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 StyleBook | Casual Wear</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="casual-wear.js"></script> <!-- JS populates casual wear items -->
+</body>
+</html>
